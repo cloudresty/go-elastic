@@ -6,7 +6,7 @@ require (
 	github.com/cloudresty/emit v1.2.6
 	github.com/cloudresty/go-env v1.0.1
 	github.com/cloudresty/ulid v1.2.1
-	github.com/elastic/go-elasticsearch/v9 v9.5.3
+	github.com/elastic/go-elasticsearch/v9 v9.6.0
 )
 
 require (
